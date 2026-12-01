@@ -1,4 +1,4 @@
-/* Vanto · style.css (EPA 3)
+/* Stock Camper Van · style.css (EPA 3)
    One stylesheet for the site. Every colour, size and space comes from the
    tokens in part 1 (shown in styleguide.html).
    Mobile first: the normal rules are for small screens; the media queries in
@@ -7,7 +7,7 @@
 /* 1 · TOKENS ------------------------------------------------------------ */
 :root {
   /* colours (contrast ratios in styleguide.html) */
-  --color-text: #1f2a33;           /* dark blue-grey, from the Vanto 13 drawing */
+  --color-text: #1f2a33;           /* dark blue-grey */
   --color-muted: #5b6670;          /* grey text, e.g. dates */
   --color-bg: #fbf8f3;             /* warm off-white page background */
   --color-surface: #f1ece3;        /* sand: cards */
@@ -46,18 +46,18 @@
   --max-width: 72rem;      /* the page never gets wider than this */
 }
 
-/* dark mode: only the colour tokens change, all other rules stay the same */
+/* dark mode ("Campfire" palette): only the colour tokens change, all other rules stay the same */
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-text: #ece6dc;
-    --color-muted: #b3bcc4;
-    --color-bg: #161c21;
-    --color-surface: #222b32;
-    --color-border: #7d8a94;
-    --color-brand: #f08a4b;
-    --color-brand-hover: #f6a878;
-    --color-brand-contrast: #161c21;
-    --color-accent: #8fd19e;
+    --color-text: #f3ebe1;
+    --color-muted: #cbbfb2;
+    --color-bg: #211b17;
+    --color-surface: #2e2621;
+    --color-border: #8a7c6e;
+    --color-brand: #f0965a;
+    --color-brand-hover: #f6b48a;
+    --color-brand-contrast: #211b17;
+    --color-accent: #9fd6ac;
   }
 }
 
@@ -141,7 +141,7 @@ main {
 /* intro: big heading, text and motto */
 .intro { margin-bottom: var(--space-5); }
 
-/* "What we build": on small screens heading, cards and drawing are stacked */
+/* "What we build": on small screens heading, cards and photo are stacked */
 .build {
   display: grid;
   grid-template-areas:
@@ -238,7 +238,7 @@ main {
   font-style: italic;
 }
 
-/* drawing with its caption */
+/* photo with its caption */
 figure { margin: 0; }
 figure img { display: block; width: 100%; border-radius: var(--radius); }
 figcaption {
@@ -277,7 +277,7 @@ figcaption {
   .intro .motto { grid-area: motto; }   /* .intro .motto is more specific than .intro p, so it wins */
 }
 
-/* 60rem (about 960 px): the cards and the drawing fit side by side */
+/* 60rem (about 960 px): the cards and the photo fit side by side */
 @media (min-width: 60rem) {
   .build {
     grid-template-columns: 1fr 1fr;

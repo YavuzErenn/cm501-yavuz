@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<!-- Vanto · style guide (EPA 3 Part A), based on cm501-labs/session-06/styleguide-template.html.
+<!-- Stock Camper Van · style guide (EPA 3 Part A), based on cm501-labs/session-06/styleguide-template.html.
      The tokens themselves live in style.css; this page shows them. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Style guide · Vanto</title>
-  <meta name="description" content="The design system of the Vanto website: colours, typography, spacing, components and breakpoints.">
+  <title>Style guide · Stock Camper Van</title>
+  <meta name="description" content="The design system of the Stock Camper Van website: colours, typography, spacing, components and breakpoints.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <style>
@@ -39,7 +39,7 @@
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
-    <p class="logo"><a href="index.html">Vanto</a></p>
+    <p class="logo"><a href="index.html">Stock Camper Van</a></p>
     <nav aria-label="Main">
       <ul class="nav-list">
         <li><a href="index.html">Home</a></li>
@@ -51,22 +51,22 @@
   </header>
 
   <main id="main" class="guide">
-    <h1>Style guide: Vanto</h1>
-    <p>Vanto is for couples and families who dream of travelling by van. The site should feel warm, handmade and ready for the road: the colours come from our Vanto 13 drawing (the orange stripe, the green hills, the dark road), and the layout stays calm so the models and dates are easy to find.</p>
+    <h1>Style guide: Stock Camper Van</h1>
+    <p>Stock Camper Van is for couples and families who dream of travelling by caravan. The site should feel warm, handmade and ready for the road: the colours are warm road-trip colours (a burnt-orange stripe, green hills, a dark road), and the layout stays calm so the models and dates are easy to find.</p>
 
     <section aria-labelledby="colours">
       <h2 id="colours">Colours</h2>
       <p>All colour tokens are defined once in <code>style.css</code>. In dark mode (<code>prefers-color-scheme: dark</code>) only these values change; switch your system to dark mode to see this page change.</p>
       <ul class="swatches">
-        <li class="swatch"><div style="background: var(--color-text)"></div><p><code>--color-text</code><br>light #1f2a33 · dark #ece6dc</p></li>
-        <li class="swatch"><div style="background: var(--color-muted)"></div><p><code>--color-muted</code><br>light #5b6670 · dark #b3bcc4</p></li>
-        <li class="swatch"><div style="background: var(--color-bg)"></div><p><code>--color-bg</code><br>light #fbf8f3 · dark #161c21</p></li>
-        <li class="swatch"><div style="background: var(--color-surface)"></div><p><code>--color-surface</code><br>light #f1ece3 · dark #222b32</p></li>
-        <li class="swatch"><div style="background: var(--color-border)"></div><p><code>--color-border</code><br>light #857a6b · dark #7d8a94</p></li>
-        <li class="swatch"><div style="background: var(--color-brand)"></div><p><code>--color-brand</code><br>light #b4470f · dark #f08a4b</p></li>
-        <li class="swatch"><div style="background: var(--color-brand-hover)"></div><p><code>--color-brand-hover</code><br>light #8f380c · dark #f6a878</p></li>
-        <li class="swatch"><div style="background: var(--color-brand-contrast)"></div><p><code>--color-brand-contrast</code><br>light #ffffff · dark #161c21</p></li>
-        <li class="swatch"><div style="background: var(--color-accent)"></div><p><code>--color-accent</code><br>light #2f6b3f · dark #8fd19e</p></li>
+        <li class="swatch"><div style="background: var(--color-text)"></div><p><code>--color-text</code><br>light #1f2a33 · dark #f3ebe1</p></li>
+        <li class="swatch"><div style="background: var(--color-muted)"></div><p><code>--color-muted</code><br>light #5b6670 · dark #cbbfb2</p></li>
+        <li class="swatch"><div style="background: var(--color-bg)"></div><p><code>--color-bg</code><br>light #fbf8f3 · dark #211b17</p></li>
+        <li class="swatch"><div style="background: var(--color-surface)"></div><p><code>--color-surface</code><br>light #f1ece3 · dark #2e2621</p></li>
+        <li class="swatch"><div style="background: var(--color-border)"></div><p><code>--color-border</code><br>light #857a6b · dark #8a7c6e</p></li>
+        <li class="swatch"><div style="background: var(--color-brand)"></div><p><code>--color-brand</code><br>light #b4470f · dark #f0965a</p></li>
+        <li class="swatch"><div style="background: var(--color-brand-hover)"></div><p><code>--color-brand-hover</code><br>light #8f380c · dark #f6b48a</p></li>
+        <li class="swatch"><div style="background: var(--color-brand-contrast)"></div><p><code>--color-brand-contrast</code><br>light #ffffff · dark #211b17</p></li>
+        <li class="swatch"><div style="background: var(--color-accent)"></div><p><code>--color-accent</code><br>light #2f6b3f · dark #9fd6ac</p></li>
       </ul>
 
       <h3>Contrast ratios</h3>
@@ -78,16 +78,16 @@
             <tr><th scope="col">Pair</th><th scope="col">Light</th><th scope="col">Dark</th><th scope="col">Needed</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row">text on bg</th><td>13.8 : 1</td><td>13.8 : 1</td><td>4.5 : 1</td></tr>
-            <tr><th scope="row">text on surface</th><td>12.4 : 1</td><td>11.6 : 1</td><td>4.5 : 1</td></tr>
-            <tr><th scope="row">muted on bg</th><td>5.5 : 1</td><td>8.9 : 1</td><td>4.5 : 1</td></tr>
-            <tr><th scope="row">muted on surface</th><td>5.0 : 1</td><td>7.5 : 1</td><td>4.5 : 1</td></tr>
-            <tr><th scope="row">brand-contrast on brand (button)</th><td>5.5 : 1</td><td>6.9 : 1</td><td>4.5 : 1</td></tr>
-            <tr><th scope="row">brand-contrast on brand-hover</th><td>7.7 : 1</td><td>8.8 : 1</td><td>4.5 : 1</td></tr>
-            <tr><th scope="row">accent on bg (links, focus)</th><td>6.0 : 1</td><td>9.6 : 1</td><td>4.5 : 1</td></tr>
-            <tr><th scope="row">accent on surface (links in cards)</th><td>5.4 : 1</td><td>8.1 : 1</td><td>4.5 : 1</td></tr>
-            <tr><th scope="row">brand on bg (header line)</th><td>5.2 : 1</td><td>6.9 : 1</td><td>3 : 1</td></tr>
-            <tr><th scope="row">border on bg</th><td>4.0 : 1</td><td>4.9 : 1</td><td>3 : 1</td></tr>
+            <tr><th scope="row">text on bg</th><td>13.8 : 1</td><td>14.4 : 1</td><td>4.5 : 1</td></tr>
+            <tr><th scope="row">text on surface</th><td>12.4 : 1</td><td>12.6 : 1</td><td>4.5 : 1</td></tr>
+            <tr><th scope="row">muted on bg</th><td>5.5 : 1</td><td>9.4 : 1</td><td>4.5 : 1</td></tr>
+            <tr><th scope="row">muted on surface</th><td>5.0 : 1</td><td>8.2 : 1</td><td>4.5 : 1</td></tr>
+            <tr><th scope="row">brand-contrast on brand (button)</th><td>5.5 : 1</td><td>7.5 : 1</td><td>4.5 : 1</td></tr>
+            <tr><th scope="row">brand-contrast on brand-hover</th><td>7.7 : 1</td><td>9.6 : 1</td><td>4.5 : 1</td></tr>
+            <tr><th scope="row">accent on bg (links, focus)</th><td>6.0 : 1</td><td>10.3 : 1</td><td>4.5 : 1</td></tr>
+            <tr><th scope="row">accent on surface (links in cards)</th><td>5.4 : 1</td><td>9.0 : 1</td><td>4.5 : 1</td></tr>
+            <tr><th scope="row">brand on bg (header line)</th><td>5.2 : 1</td><td>7.5 : 1</td><td>3 : 1</td></tr>
+            <tr><th scope="row">border on bg</th><td>4.0 : 1</td><td>4.2 : 1</td><td>3 : 1</td></tr>
           </tbody>
         </table>
       </div>
@@ -100,7 +100,7 @@
       <p class="sample" style="font-size: var(--step-3)">Heading 1 · --step-3 · 2rem to 3.25rem</p>
       <p class="sample" style="font-size: var(--step-2)">Heading 2 · --step-2 · 1.5rem to 2.125rem</p>
       <p class="sample" style="font-size: var(--step-1)">Heading 3 · --step-1 · 1.25rem to 1.5rem</p>
-      <p>Body text · --step-0 · 1rem, line height 1.5. Every Vanto is planned with you and built by hand in Bursa. <a href="#type">A text link</a>.</p>
+      <p>Body text · --step-0 · 1rem, line height 1.5. Every Stock Camper Van is built in Bursa with the equipment you choose. <a href="#type">A text link</a>.</p>
       <p style="font-size: var(--step--1)">Small print · --step--1 · 0.875rem, for captions and the footer note.</p>
     </section>
 
@@ -157,11 +157,11 @@
 
     <section aria-labelledby="breakpoints">
       <h2 id="breakpoints">Breakpoints</h2>
-      <p>Mobile first: the base styles are for small screens (from 320 px). Breakpoints are in <code>rem</code>, so they also move when users zoom or set a larger font, and they sit where the Vanto content breaks, not at device widths.</p>
+      <p>Mobile first: the base styles are for small screens (from 320 px). Breakpoints are in <code>rem</code>, so they also move when users zoom or set a larger font, and they sit where the content breaks, not at device widths.</p>
       <ul>
         <li><strong>Under 40rem:</strong> everything in one column; the navigation wraps below the logo; cards stack.</li>
         <li><strong>40rem (≈ 640 px):</strong> the intro text and the motto fit next to each other.</li>
-        <li><strong>60rem (≈ 960 px):</strong> the two "What we build" cards and the drawing sit side by side; below that the drawing would be smaller than the cards.</li>
+        <li><strong>60rem (≈ 960 px):</strong> the two "What we build" cards and the photo sit side by side; below that the photo would be smaller than the cards.</li>
         <li><strong>Without a breakpoint:</strong> the trade fair cards use <code>repeat(auto-fill, minmax(min(16rem, 100%), 1fr))</code>, so they make as many columns as fit.</li>
       </ul>
     </section>
@@ -169,12 +169,12 @@
 
   <footer class="site-footer">
     <address>
-      Vanto Campervans<br>
-      Sample Street 12, 16000 Bursa, Türkiye<br>
-      <a href="tel:+900000000000">+90 000 000 00 00</a> ·
-      <a href="mailto:hello@example.com">hello@example.com</a>
+      Stock Camper Van<br>
+      Vakıf, 2. Vazo Sk. No: 17/1, 16270 Yıldırım/Bursa, Türkiye<br>
+      <a href="tel:+905372019940">+90 537 201 99 40</a> ·
+      <a href="mailto:info@stockcampervan.com">info@stockcampervan.com</a>
     </address>
-    <p><small>© 2026 Vanto · Student project for CM-501, fictional company</small></p>
+    <p><small>© 2026 Stock Camper Van · Student project for CM-501, content used with permission</small></p>
   </footer>
 </body>
 </html>
